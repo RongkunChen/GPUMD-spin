@@ -1,0 +1,9 @@
+potential nep.txt
+time_step 0.1 100
+ensemble nvt_lan 1000 1000 100
+spin_llg gamma=3.0385 alpha=0.3 T=1000 seed=20261131
+dump_thermo 100
+dump_magnetization 100 magnetization.out warmup 5
+dump_xyz 100000 last.xyz spin
+seed 20261131
+run 100000

@@ -1,0 +1,8 @@
+potential nep.txt
+time_step 0.018 100
+ensemble nvt_lan 50 50 556
+spin_llg gamma=3.0385 alpha=0.002 T=50 seed=20261601 scheme=geometric
+dump_thermo 100
+dump_xyz 111 traj.xyz velocity force potential unwrapped_position
+seed 20261601
+run 66600

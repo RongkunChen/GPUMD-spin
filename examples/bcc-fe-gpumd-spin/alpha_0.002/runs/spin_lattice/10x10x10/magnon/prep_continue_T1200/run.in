@@ -1,0 +1,8 @@
+potential nep.txt
+time_step 0.1 100
+ensemble nvt_lan 1200 1200 100
+spin_llg gamma=3.0385 alpha=0.3 T=1200 seed=20261314 scheme=geometric
+dump_thermo 100
+dump_xyz 20 traj.xyz velocity spin
+seed 20261314
+run 20480
